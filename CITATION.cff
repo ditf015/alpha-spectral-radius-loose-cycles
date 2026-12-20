@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and the archived version of this software."
+type: software
+title: "Exact incidence computations for Uniform Hypergraphs with α-Spectral Radius at Most That of a Loose Cycle"
+version: 1.0.0
+date-released: 2026-12-20
+authors:
+  - family-names: Cha
+    given-names: Hangxi
+    affiliation: "School of Mathematical Sciences, Tongji University"
+abstract: >-
+  Python and SymPy code for the endpoint comparisons in Proposition 4.7
+  and Theorem 5.1 and the incidence inequalities for four hypertrees
+  in Theorem 5.1. The program uses exact rational arithmetic and
+  polynomial root counts on the open interval (0, 1/2).
+repository-code: "https://github.com/ditf015/alpha-spectral-radius-loose-cycles"
+license: MIT
+keywords:
+  - spectral hypergraph theory
+  - alpha-spectral radius
+  - loose cycles
+  - incidence labelings
+  - symbolic computation
